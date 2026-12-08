@@ -1,0 +1,8 @@
+{
+  "name": "Generatore di Parole Crociate V 2",
+  "description": "Crea cruciverba personalizzati in italiano a partire da una lista di parole con definizioni generate da IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
